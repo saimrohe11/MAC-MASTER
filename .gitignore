@@ -1,0 +1,20 @@
+# Compiled binaries & Windhawk temp outputs
+*.o
+*.obj
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.a
+*.so
+*.tmp
+
+# Python / IDE / OS files
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
